@@ -1,8 +1,11 @@
+---
+title: Grimward — Privacy Policy / Datenschutzerklärung
+description: Privacy policy for Grimward, a tower defense game for Android.
+---
+
 # Grimward — Privacy Policy / Datenschutzerklärung
 
-Last updated / Stand: 2026-05-13
-
-> **Hosting note:** copy the relevant section (DE or EN) into the publishing platform of choice. Recommended: GitHub Pages, free, simple. Point the URL into the Play Console listing. Both languages can live on the same page or split into `/de` and `/en` paths.
+*Last updated / Stand: 2026-05-15*
 
 ---
 
@@ -25,6 +28,7 @@ The app stores **only the following data locally on your device**:
 - **Achievements** — which achievements you have unlocked.
 
 This data is stored using Android's standard storage APIs (DataStore Preferences). It never leaves your device unless:
+
 - (a) you have enabled Android's Auto-Backup feature in your Google Account settings (this is a system-wide Android feature, not specific to Grimward), in which case Android will back up your save data and settings to your private Google Drive. Only you can access this backup. Grimward does not see, request, or use this data.
 - (b) you uninstall the app — all locally-stored data is deleted by Android.
 
@@ -33,6 +37,7 @@ This data is stored using Android's standard storage APIs (DataStore Preferences
 - **`VIBRATE`** — used for haptic feedback at gameplay events (tower placement, wave start, boss spawn). You can disable vibration in the game's Settings menu at any time. This permission is automatically granted at install time on Android and does not trigger a runtime prompt.
 
 The app does **not** request:
+
 - Internet access (`INTERNET` permission is NOT declared in the manifest)
 - Location access
 - Camera or microphone access
@@ -82,6 +87,7 @@ Die App speichert **ausschließlich folgende Daten lokal auf Ihrem Gerät**:
 - **Erfolge** — welche Erfolge Sie freigeschaltet haben.
 
 Diese Daten werden mit Androids Standard-Speicher-APIs (DataStore Preferences) gespeichert. Sie verlassen Ihr Gerät nie, es sei denn:
+
 - (a) Sie haben Androids Auto-Backup-Funktion in Ihren Google-Konto-Einstellungen aktiviert (dies ist eine systemweite Android-Funktion, nicht spezifisch für Grimward). In diesem Fall sichert Android Ihre Speicherdaten und Einstellungen in Ihrem privaten Google Drive. Nur Sie haben Zugriff auf dieses Backup. Grimward sieht, fordert oder nutzt diese Daten nicht.
 - (b) Sie deinstallieren die App — alle lokal gespeicherten Daten werden von Android gelöscht.
 
@@ -90,6 +96,7 @@ Diese Daten werden mit Androids Standard-Speicher-APIs (DataStore Preferences) g
 - **`VIBRATE`** — wird für haptisches Feedback bei Spiel-Ereignissen verwendet (Turm platzieren, Wellenstart, Boss-Spawn). Sie können die Vibration jederzeit im Einstellungs-Menü des Spiels deaktivieren. Diese Berechtigung wird auf Android automatisch beim Installieren gewährt und löst keine Laufzeit-Abfrage aus.
 
 Die App fordert **NICHT** an:
+
 - Internet-Zugang (`INTERNET`-Berechtigung ist NICHT im Manifest deklariert)
 - Standort-Zugriff
 - Kamera- oder Mikrofon-Zugriff
@@ -117,19 +124,3 @@ Sollte diese Datenschutzerklärung jemals geändert werden (z. B. wenn eine zuk�
 Für Fragen zu dieser Datenschutzerklärung wenden Sie sich bitte an: **tdgrsupport@gmail.com**
 
 Dies ist eine dedizierte Support-Adresse für Grimward. Bitte nutzen Sie sie für datenschutzbezogene Anfragen, Bug-Reports und Feature-Wünsche. Antworten können einige Tage dauern, da dies ein Hobby-/Indie-Projekt ist, das in der Freizeit gepflegt wird.
-
----
-
-## Hosting-Empfehlung
-
-**GitHub Pages** ist die einfachste Option:
-
-1. Lege ein Public-Repo an (z. B. `grimward-website` oder `andrer11444.github.io`).
-2. Kopiere diesen Inhalt in `index.md` (oder `privacy.md`) im Repo-Root.
-3. Aktiviere im Repo unter Settings → Pages den `main`-Branch.
-4. URL wird `https://andrer11444.github.io/grimward-website/privacy` o. ä.
-5. Diese URL trägst du in Google Play Console → App content → Privacy policy ein.
-
-Total-Aufwand: ~15 Minuten + DNS-Propagation-Wartezeit (paar Minuten).
-
-Falls du eigene Domain nutzen willst (z. B. `grimward.app`): GitHub Pages unterstützt Custom-Domains via CNAME. Aber für v1.0-Launch ist die GitHub-Pages-URL völlig ausreichend.
